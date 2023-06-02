@@ -2,6 +2,8 @@ import base64
 import requests
 import sys
 
+import utils.transport
+import utils.session
 file_path = sys.argv[1]
 file_name = file_path.split('/')[-1]
 
